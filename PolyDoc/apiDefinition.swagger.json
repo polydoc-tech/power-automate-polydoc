@@ -2,7 +2,7 @@
   "swagger": "2.0",
   "info": {
     "title": "PolyDoc",
-    "description": "Convert HTML or a URL into pixel-perfect PDFs and screenshots, and generate EU-compliant hybrid e-invoices (ZUGFeRD / Factur-X). PolyDoc renders with a real browser engine, so what you see in the page is what you get in the document.",
+    "description": "Convert HTML or a URL into PDFs and screenshots, with best-effort PDF/A and PDF/UA output and an optional veraPDF check. PolyDoc renders with a real browser engine, so what you see in the page is what you get in the document.",
     "version": "1.0.0",
     "contact": {
       "name": "PolyDoc",
@@ -448,7 +448,7 @@
         },
         "pdfua": {
           "type": "object",
-          "description": "Produce an accessible tagged PDF targeting PDF/UA-1. Cannot be combined with PDF/A or e-invoice.",
+          "description": "Produce an accessible tagged PDF targeting PDF/UA-1. Can be combined with PDF/A and with an e-invoice.",
           "x-ms-summary": "PDF/UA",
           "properties": {
             "verify": { "type": "boolean", "description": "Validate against veraPDF PDF/UA-1; returns an error if validation fails.", "x-ms-summary": "Verify compliance" }

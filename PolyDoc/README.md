@@ -1,7 +1,7 @@
 # PolyDoc
 
-[PolyDoc](https://polydoc.tech) turns HTML or a URL into pixel-perfect PDFs and
-screenshots, and generates EU-compliant hybrid e-invoices (ZUGFeRD / Factur-X).
+[PolyDoc](https://polydoc.tech) turns HTML or a URL into PDFs and screenshots,
+with best-effort PDF/A and PDF/UA output and an optional veraPDF check.
 Conversions render in a real browser engine, so what you see in the page is what
 you get in the document.
 
@@ -27,7 +27,7 @@ connectors, so flows that use this connector need a Power Automate Premium plan
 
 | Operation | What it does |
 | --- | --- |
-| **Convert to PDF** | Render HTML, a URL, or a saved template into a PDF. Controls for page format, margins, scale, headers/footers, bookmarks, accessible (tagged) PDFs, metadata, encryption, watermarks, and PDF/A. |
+| **Convert to PDF** | Render HTML, a URL, or a saved template into a PDF. Controls for page format, margins, scale, headers/footers, bookmarks, accessible (tagged) PDFs, metadata, encryption, watermarks, PDF/A, and PDF/UA. |
 | **Capture screenshot** | Capture a PNG, JPEG, or WebP of HTML, a URL, or a template. Full-page or clipped, with viewport and device-pixel-ratio control. |
 
 **E-invoices** are produced with **Convert to PDF**: fill in the **E-invoice**
