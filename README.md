@@ -2,7 +2,8 @@
 
 A Microsoft Power Platform **certified independent publisher connector** for
 [PolyDoc](https://polydoc.tech):
-HTML/URL to PDF, screenshots, and EU hybrid e-invoices (ZUGFeRD / Factur-X).
+HTML/URL to PDF and screenshots, with best-effort PDF/A and PDF/UA output and an
+optional veraPDF check.
 This is the Power Automate / Power Apps / Copilot Studio counterpart of the
 published [`n8n-nodes-polydoc`](https://www.npmjs.com/package/n8n-nodes-polydoc)
 node.
